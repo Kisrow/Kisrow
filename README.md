@@ -5,17 +5,13 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Frontend+Developer;React+%7C+TypeScript+%7C+JavaScript;Exploring+how+things+work;Works+on+my+machine!)
 
-*Пишу код. Разбираюсь, как он работает. Иногда жалею, что начал разбираться.*
-
 </div>
 
 ---
 
 ## 👨‍💻 Немного обо мне
 
-Я **Frontend-разработчик**. Создаю интерфейсы, разбираюсь в сложных системах и периодически задаюсь вопросом:
-
-> «А почему JavaScript вообще так работает?»
+Я **Frontend-разработчик**. Создаю интерфейсы, разбираюсь в сложных системах.
 
 Мне интересно не просто писать код, а понимать, что происходит под капотом.
 
@@ -25,9 +21,7 @@
 
 - 🏗️ Работал с enterprise-приложениями, микрофронтендами и большими кодовыми базами.
 - 🧠 Изучаю алгоритмы, структуры данных и внутреннее устройство JavaScript.
-- 📦 Разрабатываю **Warely** — собственную систему управления складскими запасами.
 - 🔬 Экспериментирую с Node.js, базами данных и архитектурой приложений.
-- 🎮 Иногда закрываю VS Code и вспоминаю, что существуют видеоигры.
 
 ---
 
@@ -67,15 +61,3 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-## 🕵️ Куда пропали мои коммиты?
-
-**Никуда. Они просто не дошли до GitHub.**
-
-Большую часть кода я пишу и храню локально. Мой SSD видел гораздо больше проектов, чем мой профиль.
-
-*Отсутствие зелёных квадратиков не означает отсутствие бурной деятельности.*
-
-**`Works on my machine™`**
